@@ -30,13 +30,7 @@
 <br clear="left" />
 <!-- markdownlint-enable MD033 -->
 
-This is a self-contained Rust implementation of Atari's original Battlezone, rendered in a native window through wgpu.
-
-<!-- markdownlint-disable MD033 -->
-<p align="center">
-<a href="https://www.buymeacoffee.com/xyzzy.tools"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="40"></a>
-</p>
-<!-- markdownlint-enable MD033 -->
+---
 
 The current game uses a native Rust state machine for twin-stick tread movement, title and high-score screens, battlefield layout, radar, enemy behaviors, saucer timings, and scoring/lives flow. During development the obstacle layout, attract-screen data, and rule tables were extracted from the original arcade ROM set, but the shipped application no longer depends on any ROM files at runtime.
 
