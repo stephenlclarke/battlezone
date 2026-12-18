@@ -1,14 +1,16 @@
 # Battlezone
 
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD013 MD033 -->
 <p>
   <img align="left" hspace="20" src="docs/battlezone-icon.png" width="200" alt="Battlezone icon: the angled green wireframe tank cropped from gameplay" />
+  <a href="#platform-support"><img alt="Platform: macOS ARM64" src="https://img.shields.io/badge/apple-macOS%20ARM64-lightgrey?logo=apple&amp;logoColor=white" /></a>
+  <a href="#platform-support"><img alt="Platform: Windows x86-64" src="https://img.shields.io/badge/windows-x86--64-lightgrey?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOSAxOSI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoOXY5SDB6bTEwIDBoOXY5aC05ek0wIDEwaDl2OUgwem0xMCAwaDl2OWgtOXoiLz48L3N2Zz4%3D" /></a>
+  <a href="#platform-support"><img alt="Platform: Linux source build" src="https://img.shields.io/badge/linux-source%20build-lightgrey?logo=linux" /></a>
   <a href="https://github.com/stephenlclarke/battlezone/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI" src="https://github.com/stephenlclarke/battlezone/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
   <a href="https://github.com/stephenlclarke/battlezone/actions/workflows/release.yml"><img alt="Release" src="https://github.com/stephenlclarke/battlezone/actions/workflows/release.yml/badge.svg" /></a>
   <a href="https://github.com/stephenlclarke/battlezone/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stephenlclarke/battlezone" /></a>
-  <a href="#download-a-binary"><img alt="macOS ARM64" src="https://img.shields.io/badge/macOS-ARM64-lightgrey?logo=apple&amp;logoColor=black" /></a>
-  <a href="#download-a-binary"><img alt="Windows x86-64" src="https://img.shields.io/badge/Windows-x86--64-lightgrey" /></a>
 </p>
+<!-- markdownlint-enable MD013 -->
 
 <p>
   <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Quality Gate Status" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=alert_status" /></a>
