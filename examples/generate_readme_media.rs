@@ -48,6 +48,8 @@ fn main() -> Result<()> {
 
     let screenshot = capture_gameplay_screenshot(&mut game, &mut screenshot_renderer);
     write_png(&screenshot_path, &screenshot)?;
+    let icon_path = screenshot_path.with_file_name("battlezone-icon.png");
+    write_png(&icon_path, &gameplay_icon(&screenshot))?;
 
     let mut gif_renderer = Renderer::new(gif_size);
     let mut game = Game::with_seed(0xBADD1E);
@@ -55,8 +57,33 @@ fn main() -> Result<()> {
     write_showcase_gif(&gif_path, &mut game, &mut gif_renderer)?;
 
     println!("wrote {}", screenshot_path.display());
+    println!("wrote {}", icon_path.display());
     println!("wrote {}", gif_path.display());
     Ok(())
+}
+
+// Crop the angled tank from the same real game frame used by the README.
+// Nearest-neighbour scaling keeps the original arcade pixels intact.
+fn gameplay_icon(frame: &RenderedImage) -> RenderedImage {
+    const CROP_X: u32 = 88;
+    const CROP_Y: u32 = 268;
+    const CROP_SIZE: u32 = 144;
+    const ICON_SIZE: u32 = 512;
+
+    let mut pixels = Vec::with_capacity((ICON_SIZE * ICON_SIZE * 4) as usize);
+    for y in 0..ICON_SIZE {
+        for x in 0..ICON_SIZE {
+            let source_x = CROP_X + x * CROP_SIZE / ICON_SIZE;
+            let source_y = CROP_Y + y * CROP_SIZE / ICON_SIZE;
+            let offset = ((source_y * frame.width + source_x) * 4) as usize;
+            pixels.extend_from_slice(&frame.pixels[offset..offset + 4]);
+        }
+    }
+    RenderedImage {
+        width: ICON_SIZE,
+        height: ICON_SIZE,
+        pixels,
+    }
 }
 
 fn capture_gameplay_screenshot(game: &mut Game, renderer: &mut Renderer) -> RenderedImage {
