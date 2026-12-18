@@ -1,27 +1,42 @@
 # Battlezone
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=coverage)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone)
-![Repo Visitors](https://visitor-badge.laobi.icu/badge?page_id=stephenlclarke.battlezone)
+<!-- markdownlint-disable MD033 -->
+<p>
+  <img align="left" hspace="20" src="docs/battlezone-icon.png" width="200" alt="Battlezone icon: the angled green wireframe tank cropped from gameplay" />
+  <a href="https://github.com/stephenlclarke/battlezone/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI" src="https://github.com/stephenlclarke/battlezone/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
+  <a href="https://github.com/stephenlclarke/battlezone/actions/workflows/release.yml"><img alt="Release" src="https://github.com/stephenlclarke/battlezone/actions/workflows/release.yml/badge.svg" /></a>
+  <a href="https://github.com/stephenlclarke/battlezone/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stephenlclarke/battlezone" /></a>
+  <a href="#download-a-binary"><img alt="macOS ARM64" src="https://img.shields.io/badge/macOS-ARM64-lightgrey?logo=apple&amp;logoColor=black" /></a>
+  <a href="#download-a-binary"><img alt="Windows x86-64" src="https://img.shields.io/badge/Windows-x86--64-lightgrey" /></a>
+</p>
+
+<p>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Quality Gate Status" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=alert_status" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Coverage" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=coverage" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=bugs" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Code Smells" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=code_smells" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Security Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=security_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Maintainability Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=sqale_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Duplicated Lines" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=duplicated_lines_density" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Lines of Code" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=ncloc" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Reliability Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=reliability_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Vulnerabilities" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=vulnerabilities" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_battlezone"><img alt="Technical Debt" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_battlezone&amp;metric=sqale_index" /></a>
+</p>
+
+<p>
+  <img alt="Repo Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=stephenlclarke.battlezone" />
+</p>
+<br clear="left" />
+<!-- markdownlint-enable MD033 -->
+
+This is a self-contained Rust implementation of Atari's original Battlezone, rendered in a native window through wgpu.
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
 <a href="https://www.buymeacoffee.com/xyzzy.tools"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="40"></a>
 </p>
 <!-- markdownlint-enable MD033 -->
-
----
-
-This is a self-contained Rust implementation of Atari's original Battlezone, rendered in a native window through wgpu.
 
 The current game uses a native Rust state machine for twin-stick tread movement, title and high-score screens, battlefield layout, radar, enemy behaviors, saucer timings, and scoring/lives flow. During development the obstacle layout, attract-screen data, and rule tables were extracted from the original arcade ROM set, but the shipped application no longer depends on any ROM files at runtime.
 
@@ -317,7 +332,7 @@ For automated docs media generation or headless regression work, use the example
 
 Run `make ci` for formatting, all-target tests, and warnings-as-errors Clippy. Run `make workflows` to lint GitHub Actions with `actionlint` installed. Tests and media generation use the CPU renderer and do not need an interactive window. Confirm native presentation separately in a live graphical session: check attract rendering, Enter starting gameplay, held controls and releases, resizing, focus changes, and Escape or window-close exit.
 
-Run `make readme-media` to regenerate `docs/battlezone.png` and `docs/start-sequence.gif` from the maintained example. The generator uses a fixed seed and captures game frames directly; it does not record a desktop window. To choose output paths:
+Run `make readme-media` to regenerate `docs/battlezone.png`, `docs/start-sequence.gif`, and `docs/battlezone-icon.png` from the maintained example. The icon crops the angled tank from the gameplay frame and preserves the original pixels; it uses no generated artwork. The generator uses a fixed seed and captures game frames directly; it does not record a desktop window. To choose output paths:
 
 ```sh
 cargo run --example generate_readme_media -- /tmp/battlezone.png /tmp/start-sequence.gif
